@@ -67,7 +67,7 @@ smart-task-manager/
 ### 1. Clone the repository
 
 ```bash
-git clone [https://github.com/Divya-hub-af/smart-task-manager.git](https://github.com/Divya-hub-af/smart-task-manager.git)
+git clone https://github.com/Divya-hub-af/smart-task-manager.git
 cd smart-task-manager
 ```
 
