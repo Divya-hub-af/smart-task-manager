@@ -1,0 +1,7 @@
+task-manager/target/
+smart-task-frontend/node_modules/
+smart-task-frontend/dist/
+task-manager/src/main/resources/application.properties
+cookies.txt
+*.log
+.env
